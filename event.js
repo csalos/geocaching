@@ -36,7 +36,13 @@
 			 [6724,"25BU","2026.07.31","Bükki körtúra"],
 			 [6699,"25MF","2026.08.01","Medves-fennsík"],
 			 [6720,"25SZ","2026.09.20","Szigetközi"],
-			 [6697,"25PB","2026.09.20","Pilisi biciklizés"]]
+			 [6697,"25PB","2026.09.20","Pilisi biciklizés"],
+			 [6779,"25BB","2026.11.28","Bakony - Balaton 25 km"],
+			 [6771,"25VV","2026.11.29","Vitányvár túra"],
+			 [6688,"25DD","2026.11.29","Dunától Dunáig"],
+			 [6738,"25KB","2026.12.03","Kelet-Börzsöny"],
+			 [6701,"25VH","2026.12.04","Tekergés a Velencei-hegységben"]
+			]
 		],
 	    [ 6755, "GN26", "Geo Nyuszi '26", "2026.04.03", "Kaposvár - Deseda"],
 	    [ 0, "Megyei Óriások (21/25)",
@@ -60,7 +66,12 @@
 			 [6721,"MO25","2026.09.18","Szelídgesztenye-liget - Liebing"],
 			 [6745,"MO08","2026.09.19","Magyarország legöregebbje"],
 			 [6706,"MO05","2026.09.22","Ősplatán a Margitszigeten"],
-			 [6703,"MO07","2026.09.25","Szent Platánok Fejérben"]]
+			 [6703,"MO07","2026.09.25","Szent Platánok Fejérben"],
+			 [6700,"MO19","2026.11.28","Hársfa a Bakonyban"],
+			 [6734,"MO12","2026.11.29","Csákányospusztai fűzfák"],
+			 [6691,"MO21","2026.12.02","Koháry-tölgy"],
+			 [6704,"MO14","2026.12.04","Pest m. legnagyobb mezei juharja"]
+			]
 		],
 	    [ 6695, "2025", "Geoszilveszter 2025", "2025.12.31", "Somogyvár"],
 	    [ 6694, "XM25", "Geokarácsony 2025", "2025.12.23", "Fonyód"],
