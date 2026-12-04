@@ -25,7 +25,7 @@
 	
 	let arrEvent = [ 
 	    [ 6767, "50FV", "L. Geocaching Fesztivál és Verseny", "2026.05.16", "Sasrét"], 
-	    [ 0, "Jubileumi körtúra (11/16)", 
+	    [ 0, "Jubileumi körtúra (16/16)", 
 		 	[[6709,"25ZS","2026.05.01","Zselic + Kapos völgye"],
 			 [6712,"25TL","2026.06.13","Szekszárdi dombság"],
 			 [6722,"25UV","2026.06.13","Üvegesek útja - Mecsek"],
@@ -41,11 +41,10 @@
 			 [6771,"25VV","2026.11.29","Vitányvár túra"],
 			 [6688,"25DD","2026.11.29","Dunától Dunáig"],
 			 [6738,"25KB","2026.12.03","Kelet-Börzsöny"],
-			 [6701,"25VH","2026.12.04","Tekergés a Velencei-hegységben"]
-			]
+			 [6701,"25VH","2026.12.04","Tekergés a Velencei-hegységben"] ]
 		],
 	    [ 6755, "GN26", "Geo Nyuszi '26", "2026.04.03", "Kaposvár - Deseda"],
-	    [ 0, "Megyei Óriások (21/25)",
+	    [ 0, "Megyei Óriások (25/25)",
 			[[6730,"MO02","2026.03.21","Sasréti ősbükkös"],
 			 [6710,"MO15","2026.03.21","Gyöngyöspusztai védett tölgyfasor"],
 			 [6733,"MO17","2026.04.10","Kasztói őstölgyes"],
@@ -70,8 +69,7 @@
 			 [6700,"MO19","2026.11.28","Hársfa a Bakonyban"],
 			 [6734,"MO12","2026.11.29","Csákányospusztai fűzfák"],
 			 [6691,"MO21","2026.12.02","Koháry-tölgy"],
-			 [6704,"MO14","2026.12.04","Pest m. legnagyobb mezei juharja"]
-			]
+			 [6704,"MO14","2026.12.04","Pest m. legnagyobb mezei juharja"] ]
 		],
 	    [ 6695, "2025", "Geoszilveszter 2025", "2025.12.31", "Somogyvár"],
 	    [ 6694, "XM25", "Geokarácsony 2025", "2025.12.23", "Fonyód"],
