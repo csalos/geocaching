@@ -24,6 +24,7 @@
 	}
 	
 	let arrEvent = [ 
+		[ 6811, "GM26", "Geo Miki '26", "2026.12.11", "Mecsek"],
 	    [ 6767, "50FV", "L. Geocaching Fesztivál és Verseny", "2026.05.16", "Sasrét"], 
 	    [ 0, "Jubileumi körtúra (16/16)", 
 		 	[[6709,"25ZS","2026.05.01","Zselic + Kapos völgye"],
