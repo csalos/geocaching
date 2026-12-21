@@ -134,8 +134,8 @@ import listsObject from 'https://csalos.github.io/geocaching/list.json' with { t
 	 * @param list [object] - láda lista átpasszolása generáláshoz
 	 */
 	function svgManipulator(svgBelseje, list) {
-		const px = list.size[0];
-		const py = list.size[1];
+		const px = list.size[puzzleRot?1:0];
+		const py = list.size[puzzleRot?0:1];
 		const sp = list.items.at(-1).span ?? 1;
 		let pieces = genPieces(px, py, sp);
 		const pc = (px*py)-sp+1;
