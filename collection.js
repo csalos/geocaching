@@ -17,6 +17,7 @@ import listsObject from 'https://csalos.github.io/geocaching/list.json' with { t
 	const puzzleSize = urlGet.get("size") || "100";
 	const puzzleAll  = urlGet.get("all") && !urlGet.get("lada") || false;
 	const puzzleSqr  = urlGet.get("sqr") || false;
+	const puzzleRot  = urlGet.get("rot") || false;
 	const ladaOldal  = urlGet.get("lada")|| false;
 
 	var myUserId;
@@ -86,8 +87,8 @@ import listsObject from 'https://csalos.github.io/geocaching/list.json' with { t
 	
 	async function loadSVG(list) {
 		try {
-			const x = list.size[0];
-			const y = list.size[1];
+			const x = list.size[puzzleRot?1:0];
+			const y = list.size[puzzleRot?0:1];
 			const response = await fetch("https://csalos.github.io/geocaching/puzzle.svg")
 			const svgText  = await response.text();
 			puzzleDiv.innerHTML = svgText;
