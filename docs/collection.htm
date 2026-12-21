@@ -58,6 +58,9 @@
 		</td><td>
 			<label for="finSqr">Ne legyenek fülek:</label>
 			<input id="finSqr" type="checkbox" onclick="myScript()" /><br />
+		</td><td>
+			<label for="finRot">Elforgat:</label>
+			<input id="finRot" type="checkbox" onclick="myScript()" /><br />
 		</td></tr>
 		<tr><td colspan=2>
 			<label for="finLada">Ha láda tulajdonos vagy, akkor ezt az opciót neked találtam ki:</label>
@@ -130,6 +133,7 @@
 			const s = +finSize.value || 100;
 			const a = finAll.checked;
 			const q = finSqr.checked;
+			const r = finRot.checked;
 			const l = finLada.checked;
 			const o = foutUrl;
 			
@@ -137,6 +141,7 @@
 						params.append("name", n);
 			if(a)		params.append("all", a);
 			if(q)		params.append("sqr", q);
+			if(r)		params.append("rot", q);
 			if(l)		params.append("lada", l);
 			if(s!==100)	params.append("size", s);
 			if(u > 0)	params.append("myUserId", u);
