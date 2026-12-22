@@ -127,7 +127,7 @@
 		
 		myScript();
 		function myScript() {
-			const u = +finUser.value;
+			const u = +finUser.value || 0;
 			const c = finSel;
 			const n = c.options[c.selectedIndex].value || "SZIL";
 			const s = +finSize.value || 100;
@@ -160,7 +160,8 @@
 			// 2. Új <script> elem létrehozása a memóriában
 		    const ujScript = document.createElement('script');
 		    ujScript.id = 'dinamikus-collection-script'; // Adunk neki egy ID-t, hogy később megtaláljuk
-			
+
+			if(u < 1)	url += "&myUserId=71532";
 		    ujScript.src = url + "&ts=" + Date.now();
 		    ujScript.type = "module";
 		    ujScript.async = true; // Biztosítja, hogy ne fagyassza le az oldalt betöltés közben
