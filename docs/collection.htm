@@ -162,7 +162,7 @@
 		    ujScript.id = 'dinamikus-collection-script'; // Adunk neki egy ID-t, hogy később megtaláljuk
 
 			if(u < 1)	url += "&myUserId=71532";
-		    ujScript.src = url + "&ts=" + Date.now();
+		    ujScript.src = url + (u<0 ? "&myUserId=71532":"") + "&ts=" + Date.now();
 		    ujScript.type = "module";
 		    ujScript.async = true; // Biztosítja, hogy ne fagyassza le az oldalt betöltés közben
 		
