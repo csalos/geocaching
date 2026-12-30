@@ -26,7 +26,7 @@ import listsObject from 'https://csalos.github.io/geocaching/list.json' with { t
 	} else if(!puzzleAll) {
 		// megnézzük kaptunk-e a scripthez userid-t
 		myUserId = urlGet.get("user") || false;
-		// Ha nem kaptunk myUserId-t a script végén, ellenőrizzük az oldalt
+		// Ha nem kaptunk, ellenőrizzük az oldalt
 		if(!myUserId) {
 			const orig = window.location.origin;
 			const geo = ["http://geocaching.hu", "https://geocaching.hu", "http://www.geocaching.hu", "https://www.geocaching.hu"];
