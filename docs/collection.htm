@@ -144,7 +144,7 @@
 			if(r)		params.append("rot", r);
 			if(l)		params.append("lada", l);
 			if(s!==100)	params.append("size", s);
-			if(u > 0)	params.append("myUserId", u);
+			if(u > 0)	params.append("user", u);
 			const url = "https://csalos.github.io/geocaching/collection.js" + (params.toString() ? "?"+params.toString() : "");
 
 			o.value = "<script src='" + url + "' type='module'><\/script>";
