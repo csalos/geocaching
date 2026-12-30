@@ -35,6 +35,7 @@ import listsObject from 'https://csalos.github.io/geocaching/list.json' with { t
 				myUserId = urlParameterek.get('id');
 			} else myUserId = "42";
 	}	}
+	console.log(myUserId);
 	
 	// Létrehozzunk az új DIV elemet
 	const puzzleDiv = document.createElement('div');
