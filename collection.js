@@ -25,7 +25,7 @@ import listsObject from 'https://csalos.github.io/geocaching/list.json' with { t
 		myUserId = Cookies.get("last_user_id");
 	} else if(!puzzleAll) {
 		// megnézzük kaptunk-e a scripthez userid-t
-		myUserId = urlGet.get("user") || false; 
+		myUserId = urlGet.get("user") || false;
 		// Ha nem kaptunk, ellenőrizzük az oldalt
 		if(!myUserId) {
 			const orig = window.location.origin;
