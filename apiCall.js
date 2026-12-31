@@ -11,7 +11,7 @@ export async function getRecord(what, userId) {
     const now = Date.now();
     
     // 1. Adatok és időbélyeg lekérése a tárolóból
-    const cachedData = localStorage.getItem(STORAGE_KEY +"_"+ userId + "_" + what);
+    const cachedData = localStorage.getItem(STORAGE_KEY + what +"_"+ userId);
     const cachedTimestamp = localStorage.getItem(TIMESTAMP_KEY + what);
 
     // 2. Ellenőrzés: Megvan-e az adat, és nem járt-e még le az idő?
@@ -40,7 +40,7 @@ export async function getRecord(what, userId) {
 
         // 4. Mentési kísérlet a localStorage-be
         try {
-            localStorage.setItem(STORAGE_KEY + what, JSON.stringify(freshData));
+            localStorage.setItem(STORAGE_KEY + what +"_"+ userId, JSON.stringify(freshData));
             localStorage.setItem(TIMESTAMP_KEY + what, now.toString());
             console.log("--> Új adatok sikeresen elmentve a localStorage-be.");
         } catch (storageError) {
