@@ -6,12 +6,12 @@ const EXPIRATION_TIME_MS = 15 * 60 * 1000;  // 15 perc ezredmásodpercben (15 * 
 // megye statisztika lekérése
 // mozgó statisztika lekérése
 // összes log lekérése
-export async function getRecord(what, myUserId) {
+export async function getRecord(what, userId) {
     console.log("--> Adatok bekérése: " + what);
     const now = Date.now();
     
     // 1. Adatok és időbélyeg lekérése a tárolóból
-    const cachedData = localStorage.getItem(STORAGE_KEY + what);
+    const cachedData = localStorage.getItem(STORAGE_KEY +"_"+ userId + "_" + what);
     const cachedTimestamp = localStorage.getItem(TIMESTAMP_KEY + what);
 
     // 2. Ellenőrzés: Megvan-e az adat, és nem járt-e még le az idő?
@@ -34,7 +34,7 @@ export async function getRecord(what, myUserId) {
           case "logok": 
           default: url = "https://api2.geocaching.hu/logsbyuser?fields=cache_id%2Cdate%2Cnotes%2Clogtype&dir=asc&userid="; break;
         }
-        const response = await fetch(url + myUserId);
+        const response = await fetch(url + userId);
         if (!response.ok) throw new Error("API hívás sikertelen: " + what);
         const freshData = await response.json();
 
